@@ -1,4 +1,4 @@
-PlanetTilt.cfg reference for default KSP:
+PlanetTilt.cfg reference for the default KSP planets:
 
 | Planet        | Body index    |
 | ------------- |--------------:|
