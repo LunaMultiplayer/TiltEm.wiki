@@ -1,4 +1,4 @@
-# How this mod works
+## How this mod works
 
 When you are below 100K meters on Kerbin you are using the "inverse rotation" mode. This means that Kerbin is static **and all the other planets and sun** move around Kerbin. This is just part of how KSP works and cannot be avoided. If you don't switch to inverse rotation, then Kerbin moves and when you try to land your vessel explodes.
 
