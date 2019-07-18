@@ -8,6 +8,8 @@ While in tracking station, you're not in inverse rotation as you don't have an a
 
 --
 
-When you're NOT in inverse rotation, TiltEm just tilts the planet transform using a harmony patch and then you see the planet tilted.
+When you're NOT in inverse rotation, TiltEm just tilts the planet transform using a [harmony](https://github.com/pardeike/Harmony) patch and then you see the planet tilted.
 
-When you're iin inverse rotation 
+When you're in inverse rotation, the whole planetarium must be tilted, so the orbit of the other planets are in the correct orbital plane. At the same time, the planet is tilted back to 0º as otherwise you'd have a tilted planet + tilted planetarium.
+
+When you're tilting the planetarium, the vessels that are in track physics must be adjusted. This is done in another harmony patch that moves them around to the correct orbital parameters based on the planetarium tilt.
