@@ -1,4 +1,4 @@
-When you are belo 100K meters on Kerbin you are using the "inverse rotation" mode. This means that Kerbin is static **and all the other planets and sun** move around Kerbin. This is just part of how KSP works and cannot be avoided. If you don't switch to inverse rotation, then Kerbin moves and when you try to land your vessel explodes.
+When you are below 100K meters on Kerbin you are using the "inverse rotation" mode. This means that Kerbin is static **and all the other planets and sun** move around Kerbin. This is just part of how KSP works and cannot be avoided. If you don't switch to inverse rotation, then Kerbin moves and when you try to land your vessel explodes.
 
 When you're above 100K meters (on Kerbin, but that altitude is different depending on the planet), then everything is back to normal and all the planets move around the sun.
 
